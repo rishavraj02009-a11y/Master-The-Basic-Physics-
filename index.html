@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhySphere | Educational Portal</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #3498db;
+            --light: #f4f7f6;
+            --dark: #333;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        /* Navigation */
+        nav {
+            background: var(--primary);
+            color: white;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        /* Content Sections */
+        .container {
+            max-width: 1000px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        .topic-card {
+            background: white;
+            border-radius: 8px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        h2 { color: var(--accent); border-bottom: 2px solid var(--accent); padding-bottom: 10px; }
+        
+        .formula-box {
+            background: #eef2f3;
+            padding: 15px;
+            border-left: 5px solid var(--accent);
+            font-family: "Courier New", Courier, monospace;
+            margin: 15px 0;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .grid { grid-template-columns: 1fr; }
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background: var(--primary);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="logo">🚀 PhySphere</div>
+        <div>
+            <a href="#electricity">Current</a>
+            <a href="#light">Light</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>Mastering Physics</h1>
+        <p>Simplified concepts for Class 10 - 12 students.</p>
+    </header>
+
+    <div class="container">
+        
+        <section id="electricity" class="topic-card">
+            <h2>⚡ Current Electricity</h2>
+            <p>Understand how electrons move and power the world around us.</p>
+            
+            <div class="grid">
+                <div>
+                    <h3>Ohm's Law</h3>
+                    <p>Potential difference across a conductor is directly proportional to the current flowing through it.</p>
+                    <div class="formula-box">V = I × R</div>
+                    
+                </div>
+                <div>
+                    <h3>Resistors in Parallel</h3>
+                    <p>In parallel, the total resistance decreases, and each component gets the same voltage.</p>
+                    <div class="formula-box">1/Rp = 1/R1 + 1/R2 + ...</div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <section id="light" class="topic-card">
+            <h2>💡 Optics: Light</h2>
+            <p>Exploring the phenomena of Reflection and Refraction.</p>
+
+            <div class="grid">
+                <div>
+                    <h3>Reflection by Mirrors</h3>
+                    <ul>
+                        <li><strong>Concave:</strong> Converges light (used in torches).</li>
+                        <li><strong>Convex:</strong> Diverges light (used in rear-view mirrors).</li>
+                    </ul>
+                    [attachment_0](attachment)
+                </div>
+                <div>
+                    <h3>Refraction (Snell's Law)</h3>
+                    <p>When light enters a denser medium, it bends towards the normal.</p>
+                    <div class="formula-box">n = sin(i) / sin(r)</div>
+                    [attachment_1](attachment)
+                </div>
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <h3>The Lens Formula</h3>
+                <p>Essential for calculating object and image distances for Class 10 and 12 exams.</p>
+                <div class="formula-box">1/f = 1/v - 1/u</div>
+                
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 PhySphere Educational Portal | Physics for Students</p>
+    </footer>
+
+</body>
+</html>
+<section id="quiz" class="topic-card">
+    <h2>🧠 Quick Physics Quiz</h2>
+    <p>Test your knowledge on Current and Light!</p>
+    <hr>
+
+    <div id="quiz-container">
+        <div class="question" style="margin-bottom: 20px;">
+            <p><strong>1. What happens to the total resistance when more resistors are added in a PARALLEL circuit?</strong></p>
+            <input type="radio" name="q1" value="wrong"> Increases<br>
+            <input type="radio" name="q1" value="correct"> Decreases<br>
+            <input type="radio" name="q1" value="wrong"> Stays the same<br>
+        </div>
+
+        <div class="question" style="margin-bottom: 20px;">
+            <p><strong>2. Which type of mirror is used as a rear-view mirror in vehicles to get a wide field of view?</strong></p>
+            <input type="radio" name="q2" value="wrong"> Concave Mirror<br>
+            <input type="radio" name="q2" value="correct"> Convex Mirror<br>
+            <input type="radio" name="q2" value="wrong"> Plane Mirror<br>
+        </div>
+
+        <button onclick="checkAnswers()" style="background: var(--accent); color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; font-weight: bold;">
+            Submit Quiz
+        </button>
+
+        <p id="quiz-result" style="margin-top: 20px; font-weight: bold; font-size: 1.2rem;"></p>
+    </div>
+</section>
+
+<script>
+    function checkAnswers() {
+        let score = 0;
+        const totalQuestions = 2;
+        
+        // Check Q1
+        const q1 = document.querySelector('input[name="q1"]:checked');
+        if (q1 && q1.value === "correct") score++;
+
+        // Check Q2
+        const q2 = document.querySelector('input[name="q2"]:checked');
+        if (q2 && q2.value === "correct") score++;
+
+        const resultDisplay = document.getElementById('quiz-result');
+        resultDisplay.innerHTML = `You scored ${score} out of ${totalQuestions}!`;
+        
+        if (score === totalQuestions) {
+            resultDisplay.style.color = "green";
+            resultDisplay.innerHTML += " - Excellent!";
+        } else {
+            resultDisplay.style.color = "orange";
+            resultDisplay.innerHTML += " - Keep practicing!";
+        }
+    }
+</script>
+
